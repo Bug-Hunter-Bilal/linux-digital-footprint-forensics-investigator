@@ -1,0 +1,7 @@
+# Generated investigation reports
+reports/*.txt
+!reports/.gitkeep
+
+# Editor/OS files
+*~
+.DS_Store
