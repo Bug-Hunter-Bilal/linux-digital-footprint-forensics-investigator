@@ -159,4 +159,5 @@ Barani Institute of Sciences, Burewala Campus
 
 ## License
 
-This project is provided for academic and educational use. Add a license file if you want to publish it under a specific open-source license.
+This project is provided for academic and educational use. 
+
